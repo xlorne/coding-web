@@ -1,0 +1,32 @@
+{
+  "name": "@coding-web/root",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev:pc": "pnpm --filter @coding-web/app-pc dev",
+    "dev:mobile": "pnpm --filter @coding-web/app-mobile dev",
+    "build:pc": "pnpm --filter @coding-web/app-pc build",
+    "build:mobile": "pnpm --filter @coding-web/app-mobile build",
+    "build:all": "pnpm -r --filter './apps/**' build",
+    "build:ui": "pnpm -r --filter './ui-components/**' build",
+    "build:bs": "pnpm -r --filter './bs-components/**' build",
+    "build:packages": "pnpm -r --filter './packages/**' build",
+    "lint": "eslint . --ext .ts,.tsx",
+    "format": "prettier --write \"**/*.{ts,tsx,json,md}\"",
+    "type-check": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.0",
+    "@types/react-dom": "^18.3.0",
+    "typescript": "^5.6.0",
+    "prettier": "^3.4.0",
+    "eslint": "^9.15.0",
+    "@typescript-eslint/eslint-plugin": "^8.15.0",
+    "@typescript-eslint/parser": "^8.15.0"
+  },
+  "engines": {
+    "node": ">=18.0.0",
+    "pnpm": ">=9.0.0"
+  },
+  "packageManager": "pnpm@9.15.0"
+}

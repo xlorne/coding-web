@@ -1,0 +1,17 @@
+{
+  "extends": "../../tsconfig.base.json",
+  "compilerOptions": {
+    "composite": true,
+    "declarationDir": "./dist",
+    "rootDir": "./src",
+    "jsx": "react-jsx"
+  },
+  "include": ["src/**/*"],
+  "exclude": ["node_modules", "dist"],
+  "references": [
+    { "path": "../../ui-components/ui-types" },
+    { "path": "../../ui-components/ui-pc" },
+    { "path": "../../packages/utils" },
+    { "path": "../../packages/api" }
+  ]
+}

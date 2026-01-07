@@ -1,0 +1,5 @@
+packages:
+  - 'apps/*'
+  - 'bs-components/*'
+  - 'ui-components/*'
+  - 'packages/*'
